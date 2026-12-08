@@ -72,7 +72,7 @@ Civitai is the largest open community for Stable Diffusion, SDXL, Flux, and vide
 
 Everything profiled for Civitai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/civitai/](https://apis.io/providers/civitai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (12)
+### APIs (13)
 
 - [Civitai OAuth API](https://apis.io/apis/civitai/civitai-oauth-api/) — OAuth 2.0 authorization-code with PKCE for third-party apps that act on behalf of a Civitai user. Supports scoped tokens, refresh flow, and per-app Buzz…
 - [Civitai Blobs API](https://apis.io/apis/civitai/civitai-blobs-api/) — Upload and reference blobs for inputs and outputs.
@@ -85,6 +85,7 @@ Everything profiled for Civitai is published on APIs.io rather than in this repo
 - [Civitai Users API](https://apis.io/apis/civitai/civitai-users-api/) — User accounts.
 - [Civitai Vault API](https://apis.io/apis/civitai/civitai-vault-api/) — A user's saved-model vault (membership tiers).
 - [Civitai Workflows API](https://apis.io/apis/civitai/civitai-workflows-api/) — Submit and manage generation workflows.
+- [Civitai Recipes API](https://apis.io/apis/civitai/civitai-recipes-api/) — The Recipes API from Civitai, for recipes.
 - [Civitai Model Versions API](https://apis.io/apis/civitai/civitai-model-versions-api/) — Specific versions of a model with files, hashes, and AIR identifiers.
 
 ### Published properties
@@ -108,6 +109,12 @@ Multi-step workflows that chain operations into a business task.
 - [Civitai Tag-Driven Model Discovery](https://apis.io/arazzos/civitai/civitai-tag-models-discovery-workflow/)
 - [Civitai Vault Add and Verify](https://apis.io/arazzos/civitai/civitai-vault-toggle-verify-workflow/)
 - [Civitai Query and Cancel a Running Workflow](https://apis.io/arazzos/civitai/civitai-workflow-query-cancel-workflow/)
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Civitai Webhooks](https://apis.io/asyncapis/civitai/civitai-webhooks/)
 
 #### MCP servers (1)
 
@@ -214,26 +221,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.civitai.com/)
 - [Documentation](https://developer.civitai.com/)
 - [Getting started](https://developer.civitai.com/orchestration/guide/getting-started)
+- [API reference](https://developer.civitai.com/llms-full.txt)
 - [Support](https://education.civitai.com/)
 - [Blog](https://civitai.com/articles)
+- [Security](https://github.com/civitai/civitai/blob/main/SECURITY.md)
 - [Terms of service](https://civitai.com/content/tos)
 - [Privacy policy](https://civitai.com/content/privacy)
 - [GitHub](https://github.com/civitai)
 
 ## API Evangelist rating
 
-**Kin Score 49.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 51.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 56.7 |
-| Contract quality | 64.4 |
+| Contract quality | 66.2 |
 | Contract governance | 13.6 |
-| Operational transparency | 28.9 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 58.3 |
-| Access clarity | 50.0 |
+| Access clarity | 55.3 |
 
-**Agent readiness 31.2** — agent-ready
+**Agent readiness 32.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -243,21 +252,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | documented (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
-| Protected Resource Metadata | — |
+| Protected Resource Metadata | documented (partial credit) |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 28.2** — AI & Biometrics
 
