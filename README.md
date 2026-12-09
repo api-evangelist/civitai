@@ -85,7 +85,7 @@ Everything profiled for Civitai is published on APIs.io rather than in this repo
 - [Civitai Users API](https://apis.io/apis/civitai/civitai-users-api/) — User accounts.
 - [Civitai Vault API](https://apis.io/apis/civitai/civitai-vault-api/) — A user's saved-model vault (membership tiers).
 - [Civitai Workflows API](https://apis.io/apis/civitai/civitai-workflows-api/) — Submit and manage generation workflows.
-- [Civitai Recipes API](https://apis.io/apis/civitai/civitai-recipes-api/) — The Recipes API from Civitai, for recipes.
+- [Civitai Recipes API](https://apis.io/apis/civitai/civitai-recipes-api/) — The Recipes API from Civitai — 1 operation(s) for recipes.
 - [Civitai Model Versions API](https://apis.io/apis/civitai/civitai-model-versions-api/) — Specific versions of a model with files, hashes, and AIR identifiers.
 
 ### Published properties
